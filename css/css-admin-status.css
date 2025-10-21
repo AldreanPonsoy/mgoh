@@ -1,0 +1,9 @@
+h5, .h5, header .h5 {
+    margin-top: 0;
+    text-align: center;
+    color: #222;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    padding: 50px 0;
+}

@@ -1,0 +1,97 @@
+.content {
+    /* make content area a responsive flex container */
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.detail,
+.report {
+    background: #fff;
+    border: 3px solid #37474F;
+    border-radius: 6px;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.detail {
+    flex: 1 1 640px; /* grow, shrink, base width */
+    max-width: 900px;
+}
+
+.report {
+    flex: 0 0 360px; /* fixed-ish column for image/upload */
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.report h2 {
+    margin-top: 0;
+}
+
+.report #display-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.report #display-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.detail .form-lebel,
+.detail .form-comments,
+.detail .form-name {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.detail input[type="text"],
+.detail input[type="date"],
+.detail select,
+.detail textarea {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.col-group,
+.col,
+.col-comment {
+    margin-bottom: 12px;
+}
+
+.col-btn {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-start;
+}
+
+/* Responsive: stack columns on narrow screens */
+@media (max-width: 900px) {
+    .content {
+        flex-direction: column;
+        padding: 12px;
+    }
+    .report {
+        order: 2;
+        width: 100%;
+        max-width: 100%;
+    }
+    .detail {
+        order: 1;
+        width: 100%;
+        max-width: 100%;
+    }
+}
